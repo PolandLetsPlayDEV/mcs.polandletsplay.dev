@@ -1,0 +1,100 @@
+/* PolandLet'sPlay Network — green variation of the main site's dark UI */
+:root { --accent: #35e75d; --accent-dark: #20c653; --accent-light: #a5ffb4; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; scroll-padding-top: 20px; }
+body { font-family: 'Outfit', sans-serif; background: #0f0f0f; color: #f5f5f5; line-height: 1.6; }
+a { color: var(--accent-light); text-decoration: none; }
+a:hover { text-decoration: underline; }
+header { background: linear-gradient(to right, #0b9f3c, #35e75d); padding: 2rem 1rem; text-align: center; }
+header h1 { font-size: 2.5rem; margin-bottom: .3rem; }
+header p { font-size: 1.1rem; color: #eaffee; }
+nav { background: #1a1a1a; padding: .8rem 1rem; display: flex; justify-content: center; flex-wrap: wrap; gap: .3rem; }
+nav a { color: #f5f5f5; margin: .25rem .4rem; padding: .5rem .85rem; border-radius: 10px; transition: .25s; }
+nav a:hover { background: #2c2c2c; color: var(--accent-light); text-decoration: none; }
+.container { padding: 2rem; max-width: 900px; margin: auto; }
+section { margin-bottom: 2.5rem; scroll-margin-top: 20px; }
+h2 { font-size: 2rem; color: var(--accent-light); margin-bottom: 1rem; }
+h3 { font-size: 1.15rem; margin-bottom: .35rem; }
+p { color: #d0d0d0; }
+.welcome-card { padding: 2rem; border: 1px solid #285336; border-radius: 20px; background: linear-gradient(130deg, #14251a, #171717 72%); box-shadow: 0 12px 35px #0005; }
+.welcome-card .eyebrow { color: var(--accent); font-size: .75rem; font-weight: 700; letter-spacing: 2px; margin-bottom: .6rem; }
+.welcome-card h2 { font-size: clamp(2rem, 5vw, 2.8rem); line-height: 1.15; }
+.welcome-card p:not(.eyebrow) { max-width: 650px; margin-bottom: 1.25rem; }
+.button { display: inline-flex; align-items: center; gap: .7rem; background: linear-gradient(to right, #0b9f3c, #35e75d); color: #07150b; font-weight: 700; padding: .75rem 1.1rem; border-radius: 12px; transition: .2s; }
+.button:hover { transform: translateY(-2px); text-decoration: none; box-shadow: 0 8px 22px #20c65335; }
+.server-card, .faq-item, .community-card { background: #161616; border: 1px solid #2a382d; border-radius: 17px; padding: 1.5rem; }
+.server-card-heading { display: flex; align-items: center; gap: .6rem; color: var(--accent-light); font-size: .78rem; font-weight: 700; letter-spacing: 1.8px; margin-bottom: 1rem; }
+.server-detail { margin: .9rem 0; }
+.detail-label { display: block; color: #929e94; font-size: .82rem; margin-bottom: .3rem; }
+.detail-value { display: flex; align-items: center; justify-content: space-between; gap: 1rem; background: #101510; border: 1px solid #2b3b2e; border-radius: 10px; padding: .65rem .8rem; overflow-wrap: anywhere; }
+.detail-value strong { color: #f5f5f5; font-size: 1rem; }
+.copy-button { border: 0; border-radius: 8px; padding: .45rem .8rem; background: #204b2b; color: #b3ffc0; font-weight: 700; cursor: pointer; }
+.copy-button:hover { background: #2b6938; }
+.server-meta { display: flex; flex-wrap: wrap; gap: .7rem 1.5rem; margin-top: 1.1rem; font-size: .88rem; color: #b7c3b9; }
+.server-meta b { color: #f0f5f0; }
+.small-note, .platform-note { margin-top: 1rem; color: #8d9a90; font-size: .82rem; }
+.section-intro { margin-top: -.5rem; margin-bottom: 1.1rem; }
+.platform-tabs { display: flex; flex-wrap: wrap; gap: .55rem; margin: 1.1rem 0; }
+.tab { border: 1px solid #344537; border-radius: 9px; background: #171d18; color: #d7e0d9; padding: .65rem 1rem; font: inherit; font-weight: 600; cursor: pointer; }
+.tab:hover { border-color: var(--accent); }
+.tab.active { background: #204b2b; color: #b3ffc0; border-color: #49c96b; }
+.instructions { background: #161616; border: 1px solid #2a382d; border-radius: 17px; padding: .7rem 1.4rem; }
+.step { display: flex; gap: 1rem; padding: 1.1rem .2rem; border-bottom: 1px solid #2a2a2a; }
+.step:last-child { border-bottom: 0; }
+.step-number { min-width: 2rem; color: var(--accent); font-weight: 800; font-size: .9rem; }
+.step p { color: #bdbdbd; font-size: .94rem; }
+.faq-item { margin-bottom: .8rem; padding: 1.2rem 1.4rem; }
+.faq-item h3 { color: #f5f5f5; }
+.faq-item p { color: #bdbdbd; }
+.community-card { text-align: center; background: linear-gradient(120deg, #14291a, #161616); border-color: #3c7546; }
+.community-card p { margin-bottom: 1.1rem; }
+    .socials {
+      margin-top: 1rem;
+    }
+
+    .socials a {
+      margin-right: 1rem;
+      display: inline-block;
+    }
+
+    footer {
+      background-color: #111;
+      text-align: center;
+      padding: 2rem 1rem;
+      font-size: 0.9rem;
+      color: #aaa;
+      margin-top: 3rem;
+    }
+
+    .footer-links {
+      margin-bottom: 1rem;
+    }
+
+    .footer-links a {
+      color: #888;
+      margin: 0 0.5rem;
+    }
+
+    .footer-links a:hover {
+      color: #ccc;
+    }
+
+    @media (max-width: 600px) {
+
+  header h1 {
+    font-size: 2rem;
+  }
+
+  .container {
+    padding: 1rem;
+  }
+
+  nav {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  nav a {
+    margin: 0.3rem 0;
+  }
+}
